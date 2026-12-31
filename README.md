@@ -1,0 +1,2 @@
+# Palo Alto Firewall AI Agent V21 — Offline Workflow Simulation
+Run `python agent.py` and `python -m unittest discover -s tests -v`. Standalone deterministic Python example combining proposal validation, caller-selected review decision and synthetic policy change/rollback snapshots. Not integrated with V19 or V20. No PAN-OS, LLM, authenticated approval, persistence, audit, real deployment or rollback. Caller decisions are not authorization. Do not use for production changes.
